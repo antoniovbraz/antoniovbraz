@@ -1,22 +1,118 @@
-<h1 align="center">Hi 👋, I'm Antonio Henrique Vanucci</h1>
-<h3 align="center">A passionate developer from Brazil</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=antoniovbraz&label=Profile%20views&color=0e75b6&style=flat" alt="antoniovbraz" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=antoniovbraz" alt="antoniovbraz" /></a> </p>
-
-- 🌱 I’m currently learning **Java, Ruby on Rails, SQL, Python, JavaScript, C and React**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/antoniovbraz" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="antoniovbraz" height="30" width="40" /></a>
+<p align="center">
+  <img src="./assets/profile-banner.png" width="100%" alt="Antonio Vanucci Braz — Negócios, tecnologia e ideias. Da operação ao código. São Paulo, Brasil." />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://rubyonrails.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rails/rails-original-wordmark.svg" alt="rails" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://www.ruby-lang.org/en/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ruby/ruby-original.svg" alt="ruby" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
+<h1 align="center">Antonio Henrique Vanucci Braz</h1>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=antoniovbraz&show_icons=true&locale=en&layout=compact" alt="antoniovbraz" /></p>
+<p align="center">
+  <strong>Empreendedor por prática. Curioso por natureza. Construindo com tecnologia.</strong>
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=antoniovbraz&show_icons=true&locale=en" alt="antoniovbraz" /></p>
+<p align="center">
+  Cofundador da <strong>Peepers</strong> · E-commerce · Produtos digitais · São Paulo
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=antoniovbraz&" alt="antoniovbraz" /></p>
+<p align="center">
+  <a href="https://www.peepers.com.br"><img src="https://img.shields.io/badge/PEEPERS_SHOP-C8FF2E?style=for-the-badge" alt="Visite a Peepers Shop" /></a>
+  <a href="https://www.linkedin.com/in/antoniovbraz/"><img src="https://img.shields.io/badge/VAMOS_CONVERSAR-15803D?style=for-the-badge" alt="Vamos conversar no LinkedIn" /></a>
+  <a href="https://github.com/antoniovbraz?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_O_C%C3%93DIGO-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=C8FF2E" alt="Explore meus repositórios públicos" /></a>
+</p>
+
+<br />
+
+## ⚡ Da operação ao código
+
+Minha matéria-prima são os problemas reais de um negócio.
+
+Sou cofundador da **Peepers**, um e-commerce de acessórios eletrônicos. Entre vendas, estoque, margens e integrações, encontro oportunidades para transformar processos em ferramentas úteis.
+
+Tenho base em desenvolvimento web e testes de software. Hoje, conecto essa base à experiência de empreender para construir sistemas que ajudam a **entender os números, reduzir trabalho repetitivo e tomar decisões com mais clareza**.
+
+> **Entender o problema. Construir a ferramenta. Conferir o resultado.**
+
+<br />
+
+## ◈ Projetos em movimento
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🟩 Peepers Shop</h3>
+<p><strong>O negócio que dá contexto ao código.</strong></p>
+<p>E-commerce de acessórios eletrônicos, com atuação no Mercado Livre, na Shopee e em loja própria. É aqui que os processos são colocados à prova, todos os dias.</p>
+<p><code>E-commerce</code> <code>Marketplaces</code> <code>Operação</code></p>
+<p><a href="https://www.peepers.com.br"><strong>Conheça a Peepers ↗</strong></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>⚙️ Peepers Tools</h3>
+<p><strong>Da rotina da loja a uma aplicação.</strong></p>
+<p>Ferramenta interna para acompanhar vendas, custos, margens, estoque e precificação. Integrações e análise financeira para tornar os números claros e verificáveis.</p>
+<p><code>Integrações</code> <code>Dados</code> <code>Software</code></p>
+<p><strong>↳ Projeto de código privado</strong></p>
+</td>
+</tr>
+</table>
+
+<br />
+
+## ⌘ Caixa de ferramentas
+
+<p>Tecnologias utilizadas nos meus projetos — com aprendizado contínuo na prática.</p>
+
+<p><strong>INTERFACES & APLICAÇÕES</strong></p>
+
+<p>
+  <img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=FFFFFF" alt="Next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&amp;logo=typescript&amp;logoColor=3178C6" alt="TypeScript" />
+</p>
+
+<p><strong>DADOS & INTEGRAÇÕES</strong></p>
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&amp;logo=postgresql&amp;logoColor=6699CC" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Supabase-0D1117?style=for-the-badge&amp;logo=supabase&amp;logoColor=3FCF8E" alt="Supabase" />
+  <img src="https://img.shields.io/badge/n8n-0D1117?style=for-the-badge&amp;logo=n8n&amp;logoColor=EA4B71" alt="n8n" />
+  <img src="https://img.shields.io/badge/APIs_REST-0D1117?style=for-the-badge" alt="APIs REST" />
+</p>
+
+<p><strong>VERSIONAMENTO & PUBLICAÇÃO</strong></p>
+
+<p>
+  <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&amp;logo=git&amp;logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=FFFFFF" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Vercel-0D1117?style=for-the-badge&amp;logo=vercel&amp;logoColor=FFFFFF" alt="Vercel" />
+</p>
+
+<br />
+
+## ◎ Princípios que guiam o trabalho
+
+**01 / Começar pelo problema**  
+Entender o processo e as pessoas antes de escolher a ferramenta.
+
+**02 / Conferir os números**  
+Separar fatos, hipóteses e estimativas. Decisão boa precisa de dados confiáveis.
+
+**03 / Automatizar com propósito**  
+Reduzir tarefas repetitivas e erros para abrir espaço ao que exige atenção.
+
+**04 / Aprender construindo**  
+Testar, revisar e melhorar com o uso real.
+
+<br />
+
+## ↗ Além do código
+
+**Filosofia · Ética · Pensamento crítico · História medieval e moderna**
+
+Gosto de compreender como as coisas funcionam — e de questionar por que funcionam assim. Essa curiosidade acompanha tanto meus interesses pessoais quanto a maneira como penso negócios e tecnologia.
+
+---
+
+<p align="center">
+  <strong>Uma boa conversa também pode ser o começo de um projeto.</strong><br /><br />
+  <a href="https://www.linkedin.com/in/antoniovbraz/">Vamos conversar no LinkedIn ↗</a>
+  &nbsp; · &nbsp;
+  <a href="https://www.peepers.com.br">Conheça a Peepers ↗</a>
+</p>
